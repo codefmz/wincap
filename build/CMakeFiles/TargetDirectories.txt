@@ -1,0 +1,3 @@
+E:/Code/WinCap/build/CMakeFiles/ALL_BUILD.dir
+E:/Code/WinCap/build/CMakeFiles/ZERO_CHECK.dir
+E:/Code/WinCap/build/src/CMakeFiles/wincap.dir

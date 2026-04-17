@@ -1,0 +1,10 @@
+^E:\CODE\WINCAP\BUILD\CMAKEFILES\8EEA465798C297D253CBFA048827294E\GENERATE.STAMP.RULE
+setlocal
+D:\code_install_package\cmake\bin\cmake.exe -SE:/Code/WinCap -BE:/Code/WinCap/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Code/WinCap/build/glfw3.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
